@@ -1,0 +1,9 @@
+{
+  "kind": "boxes",
+  "variants": {
+    "int8": "models/cargo-area-detector-int8.onnx",
+    "fp32": "models/cargo-area-detector-fp32.onnx"
+  },
+  "labels": null,
+  "threshold": 0.25
+}

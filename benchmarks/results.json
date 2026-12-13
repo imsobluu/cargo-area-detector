@@ -1,0 +1,16 @@
+{
+  "status": "experimental",
+  "evaluation": "Grouped development holdout, 371 images, INT8 at score > 0.25 and IoU ≥ 0.50. 291 TP, 64 FP and 10 FN. Region detection alone cannot establish parcel presence.",
+  "variants": {
+    "int8": {
+      "bytes": 3307005,
+      "graph_sha256": "93354ba5e1b7364ee633950c2e25a46c47c40a927a9a64a65fb22b3fffe0c590",
+      "source_sha256": "4f1998d86b6169077c7aa3985f5cedbbd2be3a47e7a51e91c19e71fdb98a0858"
+    },
+    "fp32": {
+      "bytes": 12097694,
+      "graph_sha256": "318feacf60c5f2ba7ab1fa6704c55a23b79b55ec443bd44a79d6a475dc5a2a65",
+      "source_sha256": "94eea0ba1198b3ebaa4370c76b3737531195919de807a458b090e3c675b45339"
+    }
+  }
+}
