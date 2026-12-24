@@ -1,2 +1,2 @@
-8b1db8960609177c7e6e385224e708f7b160ced7f5ca6f8d39345cef6d8ebb70  models/cargo-area-detector-int8.onnx
-92fd18a44e7a43b3a04389e1fc48e6b775fb3af3cafcf286b296a2735c071dec  models/cargo-area-detector-fp32.onnx
+39ed68f28bef6aa36326010c47c7128fb8e0277fc84b1c29686a9875cb7dc8cc  models/cargo-area-detector-fp32.onnx
+0ff6ee4837b6b72b8b53dbd6c3ba340816cd861c529785971b0a6672b895a743  models/cargo-area-detector-int8.onnx
