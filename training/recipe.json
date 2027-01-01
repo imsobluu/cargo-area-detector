@@ -1,4 +1,10 @@
 {
-  "method": "The VRP checkpoint was adapted for six epochs on 1,457 examples with screened labels. Static INT8 quantization followed fine-tuning.",
+  "architecture": "YOLOv8n (single-class cargo detector, 256x256 RGB letterbox)",
+  "method": "Full-network fine-tuning from VRP/YOLOv8n checkpoint on 1,457 screened train images (292 groups) with EMA, followed by QAT (DFL kept in FP32) and static QDQ INT8 calibration.",
+  "train_images": 1457,
+  "train_groups": 292,
+  "holdout_images": 371,
+  "holdout_groups": 70,
+  "quantization": "QAT + static QDQ INT8 (per-channel symmetric weights, DFL excluded)",
   "blind_evaluation": false
 }
